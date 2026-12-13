@@ -1,16 +1,102 @@
-# React + Vite
+# VastraMitra
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### Pure care of every wear
 
-Currently, two official plugins are available:
+VastraMitra is a full-stack clothing-care service platform designed to make laundry and garment-care services simple and convenient. Users can explore available services, view transparent pricing, authenticate securely, and manage their orders through an easy-to-use web interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- User authentication
+- Clothing-care service selection
+- Transparent service pricing
+- Order management
+- Simple and user-friendly interface
+- Responsive web design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Services
 
-## Expanding the Oxlint configuration
+- Washing
+- Ironing
+- Starching
+- Dry Cleaning
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Pricing
+
+| Service Item | Price |
+|---|---:|
+| Shirt | ₹5 |
+| Pants | ₹7 |
+| Kurti | ₹6 |
+| Kids Wear | ₹4 |
+
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Node.js
+- Backend API
+
+## Project Structure
+
+```text
+VastraMitra/
+├── public/
+├── src/
+├── App.jsx
+├── App.css
+├── main.jsx
+├── index.html
+├── package.json
+└── package-lock.json
+```
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have Node.js and npm installed.
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/harshi1796/VastraMitra.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd VastraMitra
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local development URL shown in the terminal to view the application.
+
+## Future Enhancements
+
+- Online payment integration
+- Real-time order tracking
+- Delivery management
+- Customer notifications
+- Admin dashboard
+
+## Author
+
+**Harshitha Somalraju**
+
+GitHub: https://github.com/harshi1796
